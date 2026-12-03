@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Forms for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.2.7 (202612030649)</title>
+      <pubDate>Thu, 03 Dec 2026 06:53:24 +0000</pubDate>
+      <sparkle:version>202612030649</sparkle:version>
+      <sparkle:shortVersionString>0.1.2.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- One SRG+ sign-in: if another SRG+ app on this Mac is already signed in, the sign-in screen offers "Continue as ..." with Touch ID.
+- The email or phone field and its button stay in view on every window size.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-forms-macos/releases/latest/download/SRG-Plus-Forms.dmg" type="application/octet-stream" sparkle:edSignature="H74RlUMbfr2Abx3iFtVL48PZA/bDB5b2LuujTuos2nCgrgQL61D6xGzpWvPtNnlsXaSe61HdrEOfWZCNXRneBw==" length="9544396" />
+    </item>
+    <item>
       <title>0.1.2.6 (202612010404)</title>
       <pubDate>Tue, 01 Dec 2026 04:06:35 +0000</pubDate>
       <sparkle:version>202612010404</sparkle:version>
