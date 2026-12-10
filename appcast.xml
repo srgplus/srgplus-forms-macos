@@ -6,6 +6,17 @@
     <description>Updates of SRG+ Forms for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.2.9 (202612100647)</title>
+      <pubDate>Thu, 10 Dec 2026 06:50:14 +0000</pubDate>
+      <sparkle:version>202612100647</sparkle:version>
+      <sparkle:shortVersionString>0.1.2.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- The interview video and the Agent summary that the Agent Room fills after a call no longer take a «Show it only if» rule, so a form with them moved to the top publishes again.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-forms-macos/releases/latest/download/SRG-Plus-Forms.dmg" type="application/octet-stream" sparkle:edSignature="dlCTFTnuSH/7avZ7DyQhpwlit3M9z8QjnJZ/vcvdiqa/njN3YaK224br4MgCwc9tft/ontzXTesE+vHOfGAcAw==" length="9886739" />
+    </item>
+    <item>
       <title>0.1.2.8 (202612081940)</title>
       <pubDate>Tue, 08 Dec 2026 19:44:21 +0000</pubDate>
       <sparkle:version>202612081940</sparkle:version>
