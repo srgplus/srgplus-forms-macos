@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Forms for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.1.1 (202612180523)</title>
+      <pubDate>Fri, 18 Dec 2026 05:26:10 +0000</pubDate>
+      <sparkle:version>202612180523</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Awards: make medals for your people (the look, the signature, once or every time) and give them by hand, or by a rule: a quiz passed, or SRG+ pages, collections and courses completed. Take one back when needed.
+- The medal is real 3D: drag it to turn it and see the engraving on the back.
+- Every award given keeps its own number and the list shows who got it and when.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-forms-macos/releases/latest/download/SRG-Plus-Forms.dmg" type="application/octet-stream" sparkle:edSignature="JUGr3Vpgk3m2r10zlWwnUHnrZBV9w12oeqr41OKiDnisJ9DRvw+cZZ6GRkvcA7RVU7GCblqPb49Bid0/Do8CAA==" length="11325319" />
+    </item>
+    <item>
       <title>0.1.2.9 (202612100647)</title>
       <pubDate>Thu, 10 Dec 2026 06:50:14 +0000</pubDate>
       <sparkle:version>202612100647</sparkle:version>
