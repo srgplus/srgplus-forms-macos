@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Forms for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.1.2 (202612211122)</title>
+      <pubDate>Mon, 21 Dec 2026 11:24:48 +0000</pubDate>
+      <sparkle:version>202612211122</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Exams: Preview opens a hidden exam for its team (Owner, Admins and its graders), while it stays closed to everyone else.
+- Results count each person once: four sittings by one person show as 1 person, 4 sittings.
+- The average score and the pass rate count only graded answers; the others show «To grade» until someone grades them.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-forms-macos/releases/latest/download/SRG-Plus-Forms.dmg" type="application/octet-stream" sparkle:edSignature="h40ISzLFTRZPJeZhrkgUTWTMWJY4ducUMWgUhJKyNIXF+cWj0EzqKoaadABJnlSnnioL/kn8KfpKQ83hve61DA==" length="11143264" />
+    </item>
+    <item>
       <title>1.1.1 (202612180523)</title>
       <pubDate>Fri, 18 Dec 2026 05:26:10 +0000</pubDate>
       <sparkle:version>202612180523</sparkle:version>
