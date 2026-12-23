@@ -6,6 +6,22 @@
     <description>Updates of SRG+ Forms for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.1.4 (202612230705)</title>
+      <pubDate>Wed, 23 Dec 2026 07:08:49 +0000</pubDate>
+      <sparkle:version>202612230705</sparkle:version>
+      <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+Fixes and small improvements.
+
+- On macOS 26 the app could, once in a while, close right after it opened. Fixed.
+- "Open in Forms" on a hat page in SRG+ opens that exam: its answers when some wait for points, else its results.
+- Changing workspace saves what you just typed in an open form first.
+- Settings is in the SRG+ Forms menu, where every Mac app has it. ⌘, opens it as before.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-forms-macos/releases/latest/download/SRG-Plus-Forms.dmg" type="application/octet-stream" sparkle:edSignature="W7QCFDcaLrO52YyZH77RwRLd9CNrtAq/g7WAOlwjIQcAzXIhfl31KBqpfz7n80ViGM69E/fRj/G07URxFwzWDg==" length="12322354" />
+    </item>
+    <item>
       <title>1.1.3 (202612230435)</title>
       <pubDate>Wed, 23 Dec 2026 04:39:35 +0000</pubDate>
       <sparkle:version>202612230435</sparkle:version>
