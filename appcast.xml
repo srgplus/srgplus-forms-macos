@@ -6,6 +6,22 @@
     <description>Updates of SRG+ Forms for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.1.6 (202612242033)</title>
+      <pubDate>Thu, 24 Dec 2026 20:37:14 +0000</pubDate>
+      <sparkle:version>202612242033</sparkle:version>
+      <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+A quiz's written answers, checked by an agent or a person.
+
+- Settings of a quiz, Answer Check: choose one of your agents or a person from your team, and the lesson the answers are checked against. Publish the quiz and it works.
+- Answers show who is checking, what was sent back and the student's earlier tries. You can change a decision yourself.
+- Languages: SRG+ Forms compares its own translations with the original and marks what it is not sure of.
+- Award medals have a softer light, and open in 3D at once.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-forms-macos/releases/latest/download/SRG-Plus-Forms.dmg" type="application/octet-stream" sparkle:edSignature="KG5Y2+wzTWokwmduB+T0yu+1IPoBTMy8ctPOFRrF+ciZ5CM/sLOiqTJxDxd4KlOOvIIbqy6orB8gtu+KGzBqAg==" length="13785734" />
+    </item>
+    <item>
       <title>1.1.5 (202612232203)</title>
       <pubDate>Wed, 23 Dec 2026 22:09:09 +0000</pubDate>
       <sparkle:version>202612232203</sparkle:version>
