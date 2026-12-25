@@ -6,6 +6,23 @@
     <description>Updates of SRG+ Forms for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.1.7 (202612250355)</title>
+      <pubDate>Fri, 25 Dec 2026 04:03:05 +0000</pubDate>
+      <sparkle:version>202612250355</sparkle:version>
+      <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+A form's languages, right where you work.
+
+- The editor has a language button: pick a language and click the words to translate them, with the original beside them.
+- Results and Answers read in the language you pick. Each answer says which language it was given in.
+- Translate under a written answer shows it in the language you picked, for SRG+ credits. The answer itself never changes, and each one is paid for once.
+- The list of forms shows which languages a form has.
+- Answer Check stands in the centre of its page.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-forms-macos/releases/latest/download/SRG-Plus-Forms.dmg" type="application/octet-stream" sparkle:edSignature="Oir7ja5K1YVKuJbeaTOHvIpUAPGbFxohXv2m7mTAl5clWlADZSJg7Pcco/P4aE+DG4Rj8NiQe/HFSLY0Fat0AQ==" length="14138513" />
+    </item>
+    <item>
       <title>1.1.6 (202612242033)</title>
       <pubDate>Thu, 24 Dec 2026 20:37:14 +0000</pubDate>
       <sparkle:version>202612242033</sparkle:version>
