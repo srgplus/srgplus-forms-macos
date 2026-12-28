@@ -6,6 +6,20 @@
     <description>Updates of SRG+ Forms for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.1.8 (202612280010)</title>
+      <pubDate>Mon, 28 Dec 2026 00:15:10 +0000</pubDate>
+      <sparkle:version>202612280010</sparkle:version>
+      <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A question has a description with text styles: bold, italic, lists, code with a Copy button, tables, links and pictures. The title stays short, the rest reads well under it.
+- Write it right on the page: click under a question, and the style buttons are there.
+- Pictures go into a description too, from your files or Photos.
+- The same styles work in the other languages of a form.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-forms-macos/releases/latest/download/SRG-Plus-Forms.dmg" type="application/octet-stream" sparkle:edSignature="sQGTWtv0HuZuHC4Y9EJcuEjwU+ikCKZJmTC8PXZlUDXVGN0mFbuDk2GyvD2LaYI8L4df/7BKzjfVEN3PQ4zkCQ==" length="14725256" />
+    </item>
+    <item>
       <title>1.1.7 (202612250355)</title>
       <pubDate>Fri, 25 Dec 2026 04:03:05 +0000</pubDate>
       <sparkle:version>202612250355</sparkle:version>
