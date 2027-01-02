@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Forms for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.1.9 (202701020816)</title>
+      <pubDate>Sat, 02 Jan 2027 08:20:55 +0000</pubDate>
+      <sparkle:version>202701020816</sparkle:version>
+      <sparkle:shortVersionString>1.1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Before the first translation of an answer, Forms shows once what goes to Google AI and asks you to agree. Not Now sends nothing.
+- Settings, Privacy shows since when you agreed and lets you take it back. Translations you already have stay.
+- An answer with a translation under it is shown whole.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-forms-macos/releases/latest/download/SRG-Plus-Forms.dmg" type="application/octet-stream" sparkle:edSignature="IfdVy6GGZHIUFNIIgJWhuouSKbx9+WL6s3kPeUBOnyAEFCNymTjPSRpR2iRagJEs0xtj8bMgdzbyu8CvO9oBAQ==" length="14799952" />
+    </item>
+    <item>
       <title>1.1.8 (202612280010)</title>
       <pubDate>Mon, 28 Dec 2026 00:15:10 +0000</pubDate>
       <sparkle:version>202612280010</sparkle:version>
